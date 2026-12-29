@@ -13,6 +13,9 @@ Right now I am building Tanlo for phones and tablets. My goals include publishin
 **[Film Nabzı](https://github.com/gurkanmelihsen/film-nabzi/blob/main/README.en.md)** · Python, Flask, scikit-learn, Docker<br>
 A web app that predicts whether a Turkish or English film review is positive or negative. It also shows which words influenced the decision.
 
+**[KilitKasa](https://github.com/gurkanmelihsen/KilitKasa/blob/main/README.en.md)** · Python, CustomTkinter, cryptography<br>
+A small tool that encrypts files and folders from the Windows right-click menu. It works offline and does not delete the original until the encrypted copy has been verified.
+
 **Tanlo** · Flutter, Dart · in development, closed source<br>
 A time planning app for students. You write the task and how long it takes, and it suggests a free time in your week without touching your classes or your sleep. I received the Technical Excellence Award for it at the IT exhibition of Samsun University's Vocational School of Technical Sciences (December 2026).
 
